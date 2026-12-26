@@ -1,0 +1,97 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+   All   Books   Articles   Writing   Free books
+
+    Title, writer or kind                                             6 free classics
+
+   Adventure   Mystery   Science Fiction   Horror   Fantasy   Philosophy   Poetry   Comedy   Shorts
+
+   Frankenstein                                       5 hours     ░░░░░░░░░░░░░░
+   Mary Shelley  A student gives life to what he then can't…      ░░░░░░░░░░░░░░
+                                                                  ░░░░░░░░░░░░░░
+   Moby-Dick; or, The Whale                   In your library     ░░░░░░░░░░░░░░
+   Herman Melville  A captain hunts the whale that took his…      ░░░░░░░░░░░░░░
+                                                                  ░░░░░░░░░░░░░░
+   The Time Machine                                   2 hours     ░░░░░░░░░░░░░░
+   H. G. Wells  A man goes to the end of the world and is la…     ░░░░░░░░░░░░░░
+
+   The Lost World                                     5 hours     Moby-Dick; or, The Whale
+   Arthur Conan Doyle  Four men find what should have died o…     Herman Melville
+                                                                  Fiction, Adventure · 15 hours · easy to read
+   Dracula                                           11 hours
+   Bram Stoker  A solicitor visits a client who doesn't show…     A captain hunts the whale that took his leg. It was
+                                                                  read by lamplight when it came out, passed from
+   The Republic                                       8 hours     hand to hand, and has not been out of print since.
+   Plato  What is right, asked until everyone is tired.           This edition was put together with care from the
+                                                                  first printings, and its spelling was brought up to
+                                                                  date only where nobody would miss the old one.
+
+
+
+
+
+
+
+
+
+                                                                  From Standard Ebooks, free to keep. Out of
+                                                                  copyright in the United States; elsewhere, check.
+
+   Enter Open   ↑ ↓ Choose   A–Z Search   Tab Library   F1 All keys
+
+====================
+
+   ···   ·····   ········   ·······  abbbbabbbbba
+
+   cddddddcddddddcddcddddcccccccccccccccccccccccccccccccccccccccccc   e eeee eeeeeeee
+
+   eeeeeeeee   eeeeeee   eeeeeee eeeeeee   eeeeee   eeeeeee   eeeeeeeeee   eeeeee   eeeeee   eeeeee
+
+   ffffffffffff                                       e eeeee     ░░░░░░░░░░░░░░
+   ···· ·······  e eeeeeee eeeee eeee ee eeee ee eeee eeeeee      ░░░░░░░░░░░░░░
+                                                                  ░░░░░░░░░░░░░░
+ aaggggggggggagggagggagggggaaaaaaaaaaaaaaaaaaahhahhhhahhhhhhhaa   ░░░░░░░░░░░░░░
+ aaiiiiiiaiiiiiiiiaajajjjjjjjajjjjjajjjajjjjjajjjjajjjjajjjjaaa   ░░░░░░░░░░░░░░
+                                                                  ░░░░░░░░░░░░░░
+   fff ffff fffffff                                   e eeeee     ░░░░░░░░░░░░░░
+   ·· ·· ·····  e eee eeee ee eee eee ee eee eeeee eee ee eee     ░░░░░░░░░░░░░░
+
+   fff ffff fffff                                     e eeeee     ffffffffff fff fff fffff
+   ······ ····· ·····  eeee eee eeee eeee eeeeee eeee eeee ee     ······ ········
+                                                                  eeeeeeee eeeeeeeee e ee eeeee e eeee ee eeee
+   fffffff                                           ee eeeee
+   ···· ······  e eeeeeeeee eeeeee e eeeeee eee eeeeeee eeeee     · ······· ····· ··· ····· ···· ···· ··· ···· ·· ···
+                                                                  ···· ·· ········· ···· ·· ···· ···· ······ ····
+   fff ffffffff                                       e eeeee     ···· ·· ····· ··· ··· ··· ···· ··· ·· ····· ······
+   ·····  eeee ee eeeeee eeeee eeeee eeeeeeee ee eeeeee           ···· ······· ··· ··· ········ ···· ···· ···· ···
+                                                                  ····· ·········· ··· ··· ········ ··· ······· ·· ··
+                                                                  ···· ···· ····· ······ ····· ···· ··· ··· ····
+
+
+
+
+
+
+
+
+
+                                                                  eeee eeeeeeee eeeeeee eeee ee eeeee eee ee
+                                                                  eeeeeeeee ee eee eeeeee eeeeeee eeeeeeeeee eeeeee
+
+   kkkkk ····   k k ······   kkk ······   kkk ·······   kk ··· ····
+
+====================
+· soft on paper
+a on press
+b ink on press
+c on sunk
+d faint on sunk
+e faint on paper
+f ink on paper bold
+g ink on press bold
+h accent on press
+i soft on press
+j faint on press
+k ink on paper

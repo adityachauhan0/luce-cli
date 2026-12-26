@@ -1,0 +1,93 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+
+                 On Keeping a Notebook by the Window
+
+                 Mira Lindqvist · 1 minute
+
+                 I began keeping a notebook by the window in the winter the clocks
+                 stopped. It was a small book, ruled in grey, and I meant only to
+                 write down the weather.
+
+
+                 What the weather teaches
+
+                 The weather is the oldest news there is. Rain before seven, fine
+                 by eleven, my grandmother said, and was right about as often as
+                 the forecast.
+
+                 ▎ The world is always larger than the sentence, and the sentence
+                 ▎ is all we can carry home.
+
+                 • Write the hour first, then the light.
+                 • Leave a line empty for whatever you forgot.
+                 • Never tear out a page.
+
+
+                 A year of mornings
+
+                 Season                                            Mornings  Pages
+                 ──────────────────────────────────────────────────────────────────
+                 Winter                                                  81    112
+                 Spring                                                  74     95
+                 Summer, when the light came too early for anyone        52     48
+
+                 I counted them once, with a short program, because I didn’t
+                 believe it:
+
+
+
+   ← → Turn   v Highlight   1 Contents   3 Notes   / Find   Esc Library   - = Width   ? All keys
+====================
+
+
+
+                 ·· ······· · ········ ·· ··· ······
+
+                 aaaa aaaaaaaaa a a aaaaaa
+
+                 b bbbbb bbbbbbb b bbbbbbbb bb bbb bbbbbb bb bbb bbbbbb bbb bbbbbb
+                 bbbbbbbb bb bbb b bbbbb bbbbb bbbbb bb bbbbb bbb b bbbbb bbbb bb
+                 bbbbb bbbb bbb bbbbbbbb
+
+
+                 ···· ··· ······· ·······
+
+                 bbb bbbbbbb bb bbb bbbbbb bbbb bbbbb bbb cccc cccccc cccccc cccc
+                 cc ccccccb bb bbbbbbbbbbb bbbbb bbb bbb bbbbb bbbbb bb bbbbb bb
+                 ddd ddddddddb
+
+                 e ccc ccccc cc cccccc cccccc cccc ccc ccccccccc ccc ccc cccccccc
+                 e cc ccc cc ccc ccccc ccccc
+
+                 f bbbbb bbb bbbb bbbbbb bbbb bbb bbbbbb
+                 f bbbbb b bbbb bbbbb bbb bbbbbbbb bbb bbbbbbb
+                 f bbbbb bbbb bbb b bbbbb
+
+
+                 · ···· ·· ········
+
+                 ······                                            ········  ·····
+                 gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg
+                 bbbbbb                                                  bb    bbb
+                 bbbbbb                                                  bb     bb
+                 bbbbbbb bbbb bbb bbbbb bbbb bbb bbbbb bbb bbbbbb        bb     bb
+
+                 b bbbbbbb bbbb bbbbb bbbb b bbbbb bbbbbbbb bbbbbbb b bbbbbb
+                 bbbbbbb bbb
+
+
+
+   b b aaaa   b aaaaaaaaa   b aaaaaaaa   b aaaaa   b aaaa   bbb aaaaaaa   b b aaaaa   b aaa aaaa
+====================
+· ink on paper bold
+a soft on paper
+b ink on paper
+c ink on paper italic
+d ink on paper underlined
+e accent on paper
+f faint on paper
+g line on paper

@@ -1,0 +1,80 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+                 Winter notes
+
+                 Things to look at again when it is quiet.
+                 ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖
+                    Change
+
+                    P Text ✓
+                    1 Heading 1                     #
+                    2 Heading 2                    ##
+                    3 Heading 3                   ###
+                    B Bullet                        -
+                    N Number                       1.
+                    T To-do                        []
+                    G Toggle
+                    Q Quote                         >
+                    C Callout                           l you come to the end: then
+                    E Code                        ```
+                    M Equation                     $$
+                    W Diagram              ```mermaid
+                    O Write a note on the highlight
+                    0 Remove the highlight
+                    U Move up
+                    D Move down
+                    Y Make a copy
+                    X Delete
+                 ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+   Ctrl-B Bold   Ctrl-T I Italic   / Add   Ctrl-T Change   Ctrl-L Link   Ctrl-F Find
+   Ctrl-Z Undo   Ctrl-Y Redo   Ctrl-A Select   Ctrl-N New page   Ctrl-G All keys
+====================
+
+
+                 ······ ·····
+
+                 aaaaaa aa aaaa aa aaaaa aaaa aa aa bbbbbb
+                 ccccccccccccccccccccccccccccccccccccccc
+                 dddeeeeeedddddddddddddddddddddddddddddd
+                 ddddddddddddddddddddddddddddddddddddddd
+                 ddfgfhhhhfiffffffffffffffffffffffffffdd
+                 dddjdkkkkkkkdkdddddddddddddddddddddlddd
+                 dddjdkkkkkkkdkddddddddddddddddddddllddd
+                 dddjdkkkkkkkdkdddddddddddddddddddlllddd
+                 dddjdkkkkkkddddddddddddddddddddddddlddd
+                 dddjdkkkkkkdddddddddddddddddddddddllddd
+                 dddjdkkkkkddddddddddddddddddddddddllddd
+                 dddjdkkkkkkdddddddddddddddddddddddddddd
+                 dddjdkkkkkdddddddddddddddddddddddddlddd
+                 dddjdkkkkkkkdddddddddddddddddddddddddddm mmm mmmm mm mmm mmmm mmmm
+                 dddjdkkkkddddddddddddddddddddddddlllddd
+                 dddjdkkkkkkkkdddddddddddddddddddddllddd
+                 dddjdkkkkkkkddddddddddddddllllllllllddd
+                 dddjdkkkkkdkdkkkkdkkdkkkdkkkkkkkkkddddd
+                 dddjdkkkkkkdkkkdkkkkkkkkkdddddddddddddd
+                 dddjdkkkkdkkddddddddddddddddddddddddddd
+                 dddjdkkkkdkkkkddddddddddddddddddddddddd
+                 dddjdkkkkdkdkkkkddddddddddddddddddddddd
+                 dddjdkkkkkkdddddddddddddddddddddddddddd
+                 ccccccccccccccccccccccccccccccccccccccc
+   aaaaaa nnnn   aaaaaa a nnnnnn   a nnn   aaaaaa nnnnnn   aaaaaa nnnn   aaaaaa nnnn
+   aaaaaa nnnn   aaaaaa nnnn   aaaaaa nnnnnn   aaaaaa nnn nnnn   aaaaaa nnn nnnn
+====================
+· ink on paper bold
+a ink on paper
+b ink on mark-1
+c raised on paper
+d on raised
+e ink on raised bold
+f on press
+g soft on press
+h ink on press
+i accent on press
+j soft on raised
+k ink on raised
+l faint on raised
+m ink on paper italic
+n soft on paper

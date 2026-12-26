@@ -1,0 +1,47 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+  ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖
+    Add a book or an article                ~/Downloads
+
+     Type to narrow, or a path, or a web address
+
+     a tale.epub                                6 bytes
+     letter.pdf                                 8 bytes
+
+
+
+
+
+    Enter Take it   ← Folder above   Tab Next place
+  ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+
+====================
+
+  ························································
+  aabbbababbbbabbabbabbbbbbbaaaaaaaaaaaaaaaacccccccccccaaa
+ daaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+ daaeffffeffefffffffeffefefffffeffefefffefffffffeeeeeeeeaa
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  aadgdgggggggggddddddddddddddddddddddddddddddddhdhhhhhdaa
+  aaaccccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaiaiiiiiaaa
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+  aacccccaiiiiaiiaaacaiiiiiiaiiiiiaaacccaiiiiaiiiiiaaaaaaa
+  ························································
+
+====================
+· raised on paper
+a on raised
+b ink on raised bold
+c soft on raised
+d on press
+e on sunk
+f faint on sunk
+g ink on press
+h faint on press
+i faint on raised

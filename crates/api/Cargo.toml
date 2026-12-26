@@ -1,0 +1,11 @@
+[package]
+name = "luce-api"
+description = "What can be asked of Luce, and what comes back. Shared by the engine and everyone who talks to it."
+version.workspace = true
+edition.workspace = true
+license = "GPL-3.0-or-later"
+publish.workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true

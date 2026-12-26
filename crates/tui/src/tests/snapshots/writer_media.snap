@@ -1,0 +1,100 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+
+                 Seen
+
+                                             ░░░░░░░░░
+                                             ░░░░░░░░░
+                                             ░░░░░░░░░
+                 A lamp, lit
+
+                   ▶ walk.mp4                                       Video, 1.3 MB
+                   ♪ rain.mp3                                        Sound, 41 KB
+                   ▤ letter.pdf                                      PDF, 8 bytes
+                   ▫ data.bin                                     File, 900 bytes
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   Ctrl-O Open   Ctrl-T Replace, save, move   Enter Go on below   Ctrl-Z Undo   Ctrl-G All keys
+====================
+
+
+
+                 ····
+
+                                             ░░░░░░░░░a
+                                             ░░░░░░░░░a
+                                             ░░░░░░░░░a
+                 b bbbbb bbb
+
+                 aacaddddddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeeeeeeaeeeaeeaa
+                 aacaddddddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeeeeeeaeeaeeaa
+                 aacaddddddddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeeeeaeaeeeeeaa
+                 aacaddddddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeeeeeaeeeaeeeeeaa
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ffffff bbbb   ffffff bbbbbbbb bbbbb bbbb   fffff bb bb bbbbb   ffffff bbbb   ffffff bbb bbbb
+====================
+· ink on paper bold
+a on sunk
+b soft on paper
+c soft on sunk
+d ink on sunk
+e faint on sunk
+f ink on paper

@@ -1,0 +1,42 @@
+[package]
+name = "luce-ingest"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Turns book files and web articles into plain structured text."
+publish = false
+
+[dependencies]
+encoding_rs = "0.8"
+# Local ONNX inference for article DOM object decisions (same version/features as luce-ocr).
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "download-binaries", "tls-native", "api-24"] }
+# A picture's size from its header, for figures in EPUB text.
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "gif", "webp", "bmp", "tiff"] }
+percent-encoding = "2"
+# A book's own fonts: WOFF 1.0 tables, IDPF obfuscation's key, the font's own name.
+flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
+sha1_smol = "1"
+ttf-parser = "0.25"
+# WOFF2 books' fonts (Brotli). MIT; pulls brotli-decompressor (BSD-3-Clause or MIT).
+wuff = "0.2"
+pulldown-cmark = { version = "0.13", default-features = false }
+roxmltree = "0.20"
+scraper = "0.29"
+serde = { version = "1", features = ["derive"] }
+ureq = "3"
+# Where a line may end in text with no spaces: see `words.rs`. Both Apache-2.0 or MIT, no deps.
+unicode-linebreak = "0.1.5"
+unicode-segmentation = "1.13"
+zip = { version = "9", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = { version = "0.6", features = ["exception"] }
+objc2-core-foundation = { version = "0.3", default-features = false, features = ["std", "CFCGTypes", "CFBase", "CFString"] }
+objc2-core-graphics = { version = "0.3", default-features = false, features = ["std", "CGBitmapContext", "CGColorSpace", "CGContext", "CGImage"] }
+objc2-app-kit = { version = "0.3", default-features = false, features = ["std", "NSBitmapImageRep", "NSGraphics", "NSImage", "NSImageRep"] }
+objc2-foundation = { version = "0.3", default-features = false, features = ["std", "NSData", "NSDictionary", "NSObject", "NSString", "NSURL", "NSValue", "NSArray"] }
+objc2-pdf-kit = { version = "0.3", default-features = false, features = ["std", "objc2-app-kit", "objc2-core-graphics", "PDFAction", "PDFActionGoTo", "PDFDestination", "PDFDocument", "PDFOutline", "PDFPage", "PDFSelection"] }
+
+[dev-dependencies]
+# Reading text.json as it is kept, as an older Luce would.
+serde_json = "1"

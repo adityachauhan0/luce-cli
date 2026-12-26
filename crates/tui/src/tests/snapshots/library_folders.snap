@@ -1,0 +1,61 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+   All   Books   Articles   Writing   Free books      Latest opened   Covers
+
+   Everything              + New page  n                            8 things
+   Essays
+   Novels                  ░░░░  Alice’s Adventures in Wonderland         0%
+     For winter            ░░░░  Lewis Carroll  Novels
+                           ░░░░  37 minutes · 1 highlight · children
+
+                            ¶    On Keeping a Notebook by the Win…       30%
+                                 Mira Lindqvist  Essays
+                                 1 minute left
+
+                            ✎    Winter notes
+                                 Page
+                                 1 minute
+
+                           ░░░░  The Yellow Wallpaper               Finished
+                           ░░░░  Charlotte Perkins Gilman  Novels
+                           ░░░░  6 hours
+
+
+   ← → Books, articles, writing   Enter Open   n New page   ? All keys
+
+====================
+
+  ·aaa·  bbbbb   bbbbbbbb   bbbbbbb   bbbb bbbbb      bbbbbb bbbbbb   bbbbbb
+
+   cccccccccc              d bbb bbbb  e                            e eeeeee
+  ·ffffff··············
+   bbbbbb                  ░░░░  ccccccc cccccccccc cc cccccccccc         bb
+     bbb bbbbbb            ░░░░  bbbbb bbbbbbb  eeeeee
+                           ░░░░  ee eeeeeee e e eeeeeeeee e eeeeeeee
+
+                            e    cc ccccccc c cccccccc cc ccc cccc       bbb
+                                 bbbb bbbbbbbbb  eeeeee
+                                 e eeeeee eeee
+
+                            e    cccccc ccccc
+                                 bbbb
+                                 e eeeeee
+
+                           ░░░░  ccc cccccc ccccccccc               bbbbbbbb
+                           ░░░░  bbbbbbbbb bbbbbbb bbbbbb  eeeeee
+                           ░░░░  e eeeee
+
+
+   g g bbbbbb bbbbbbbbb bbbbbbb   ggggg bbbb   g bbb bbbb   g bbb bbbb
+
+====================
+· on press
+a ink on press
+b soft on paper
+c ink on paper bold
+d accent on paper
+e faint on paper
+f soft on press
+g ink on paper

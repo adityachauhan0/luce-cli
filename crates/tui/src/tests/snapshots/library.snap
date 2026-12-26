@@ -1,0 +1,89 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+   All   Books   Articles   Writing   Free books                                    Latest opened   Covers
+
+   Everything              + New page  n    + Add a book or article  a                            8 things
+   Essays
+   Novels                  ░░░░  Alice’s Adventures in Wonderland                                       0%
+     For winter            ░░░░  Lewis Carroll  Novels
+                           ░░░░  37 minutes · 1 highlight · children
+
+                            ¶    On Keeping a Notebook by the Window                                   30%
+                                 Mira Lindqvist  Essays
+                                 1 minute left
+
+                            ✎    Winter notes
+                                 Page
+                                 1 minute
+
+                           ░░░░  The Yellow Wallpaper                                             Finished
+                           ░░░░  Charlotte Perkins Gilman  Novels
+                           ░░░░  6 hours
+
+                           ░░░░  吾輩は猫である                                                        12%
+                           ░░░░  夏目漱石  Novels
+                           ░░░░  5 hours left
+
+                           ░░░░  Moby-Dick; or, The Whale                                              43%
+                           ░░░░  Herman Melville  Novels/For winter
+                           ░░░░  3 hours left
+
+                           ░▔▔▔  Walden                                                                New
+                           ░░◈░  Henry David Thoreau  Novels/For winter
+                           ░░░░  4 hours
+
+
+   ← → Books, articles, writing   Enter Open   n New page   a Add   / Search   f Folders   ? All keys
+
+====================
+
+  ·aaa·  bbbbb   bbbbbbbb   bbbbbbb   bbbb bbbbb                                    bbbbbb bbbbbb   bbbbbb
+
+   cccccccccc              d bbb bbbb  e    d bbb b bbbb bb bbbbbbb  e                            e eeeeee
+   bbbbbb
+   bbbbbb                ··░░░░··fffffff·ffffffffff·ff·ffffffffff·······································gg··
+     bbb bbbbbb          ··░░░░··ggggg·ggggggg··hhhhhh······················································
+                         ··░░░░··hh·hhhhhhh·h·h·hhhhhhhhh·h·hhhhhhhh········································
+
+                            e    cc ccccccc c cccccccc cc ccc cccccc                                   bbb
+                                 bbbb bbbbbbbbb  eeeeee
+                                 e eeeeee eeee
+
+                            e    cccccc ccccc
+                                 bbbb
+                                 e eeeeee
+
+                           ░░░░  ccc cccccc ccccccccc                                             bbbbbbbb
+                           ░░░░  bbbbbbbbb bbbbbbb bbbbbb  eeeeee
+                           ░░░░  e eeeee
+
+                           ░░░░  c c c c c c c                                                         bbb
+                           ░░░░  b b b b   eeeeee
+                           ░░░░  e eeeee eeee
+
+                           ░░░░  cccccccccc ccc ccc ccccc                                              bbb
+                           ░░░░  bbbbbb bbbbbbbb  eeeeeeeeee eeeeee
+                           ░░░░  e eeeee eeee
+
+                           ░iii  cccccc                                                                bbb
+                           ░░j░  bbbbb bbbbb bbbbbbb  eeeeeeeeee eeeeee
+                           ░░░░  e eeeee
+
+
+   k k bbbbbb bbbbbbbbb bbbbbbb   kkkkk bbbb   k bbb bbbb   k bbb   k bbbbbb   k bbbbbbb   k bbb bbbb
+
+====================
+· on press
+a ink on press
+b soft on paper
+c ink on paper bold
+d accent on paper
+e faint on paper
+f ink on press bold
+g soft on press
+h faint on press
+i own on own
+j foil on own
+k ink on paper

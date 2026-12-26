@@ -1,0 +1,84 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+
+               ▎ Continue                                              ░░░░░░░░░░░░
+            ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖
+               note
+
+               Go
+               On Keeping a Notebook by the Window                     Mira Lindqvist
+               Winter notes                                                      Page
+
+               In the text
+               On Keeping a Notebook by the Window           On Keeping a Notebook b…
+               I began keeping a notebook by the window i…   On Keeping a Notebook b…
+               let pages: u32 = notebook                     On Keeping a Notebook b…
+               The notebook is full now. I have bought an…   On Keeping a Notebook b…
+               Notebooks, ruled, not lined                               Winter notes
+            ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+
+                 Find a free book  1,500 classics, yours to keep
+
+
+
+
+
+
+
+
+
+
+   Enter Open   ↑ ↓ Choose   Tab Library   Ctrl-B Free books   Ctrl-N New page   F1 All keys
+
+====================
+
+
+
+               · aaaaaaaa                                              ░░░░░░░░░░░░
+            bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+            ccdeeeedddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddcc
+            cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+            cccffccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+            ccghhghhhhhhhghghhhhhhhhghhghhhghhhhhhgggggggggggggggggggggiiiigiiiiiiiiigcc
+            cccjjjjjjcjjjjjccccccccccccccccccccccccccccccccccccccccccccccccccccccffffccc
+            cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+            cccffcfffcffffcccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+            ccckkckkkkkkkckcllllkkkkckkckkkckkkkkkcccccccccccffcfffffffcfcffffffffcffccc
+            ccckckkkkkckkkkkkkckcllllkkkkckkckkkckkkkkkckkcccffcfffffffcfcffffffffcffccc
+            ccckkkckkkkkkckkkckcllllkkkkcccccccccccccccccccccffcfffffffcfcffffffffcffccc
+            ccckkkcllllkkkkckkckkkkckkkkckckkkkckkkkkkckkkcccffcfffffffcfcffffffffcffccc
+            cccllllkkkkkkckkkkkkckkkckkkkkcccccccccccccccccccccccccccccccffffffcfffffccc
+            bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+
+                 mmmm m mmmm mmmm  aaaaa aaaaaaaaa aaaaa aa aaaa
+
+
+
+
+
+
+
+
+
+
+   nnnnn mmmm   n n mmmmmm   nnn mmmmmmm   nnnnnn mmmm mmmmm   nnnnnn mmm mmmm   nn mmm mmmm
+
+====================
+· accent on paper
+a faint on paper
+b raised on paper
+c on raised
+d on sunk
+e ink on sunk
+f faint on raised
+g on press
+h ink on press
+i faint on press
+j ink on raised
+k soft on raised
+l accent on raised underlined
+m soft on paper
+n ink on paper

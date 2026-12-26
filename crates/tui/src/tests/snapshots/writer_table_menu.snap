@@ -1,0 +1,92 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+
+                 ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖
+                    This table
+                                                    quiet.
+                    A Add a row above
+                    B Add a row below
+                    L Add a column to the left
+                    R Add a column to the right
+                    U Move the row up
+                    D Move the row down
+                    P Move the column left
+                    N Move the column right
+                    1 Line up left ✓
+                    2 Line up in the middle
+                    3 Line up right
+                    H Heading row ✓
+                    X Delete the row                 till you come to the end: then
+                    C Delete the column
+                    Y Copy of the table below
+                    Z Delete the table
+                 ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+                  Rain │
+
+
+
+
+
+
+
+
+
+
+   Tab Next cell   Enter Down   Ctrl-T Rows and columns   Alt-↑ Row up   Alt-↓ Row down
+   Ctrl-Z Undo   Ctrl-G All keys
+====================
+
+
+
+                 ···································
+                 aaabbbbabbbbbaaaaaaaaaaaaaaaaaaaaaa
+                 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacccccc
+                 aadedfffdfdfffdfffffdddddddddddddaa
+                 aaagahhhahahhhahhhhhaaaaaaaaaaaaaaa
+                 aaagahhhahahhhhhhahhahhhahhhhaaaaaa
+                 aaagahhhahahhhhhhahhahhhahhhhhaaaaa
+                 aaagahhhhahhhahhhahhaaaaaaaaaaaaaaa
+                 aaagahhhhahhhahhhahhhhaaaaaaaaaaaaa
+                 aaagahhhhahhhahhhhhhahhhhaaaaaaaaaa
+                 aaagahhhhahhhahhhhhhahhhhhaaaaaaaaa
+                 aaagahhhhahhahhhhaiaaaaaaaaaaaaaaaa
+                 aaagahhhhahhahhahhhahhhhhhaaaaaaaaa
+                 aaagahhhhahhahhhhhaaaaaaaaaaaaaaaaa
+                 aaagahhhhhhhahhhaiaaaaaaaaaaaaaaaaa
+                 aaagahhhhhhahhhahhhaaaaaaaaaaaaaaaa jjjj jjj jjjj jj jjj jjjj jjjj
+                 aaagahhhhhhahhhahhhhhhaaaaaaaaaaaaa
+                 aaagahhhhahhahhhahhhhhahhhhhaaaaaaa
+                 aaagahhhhhhahhhahhhhhaaaaaaaaaaaaaa
+                 ···································
+                 kllllkm
+
+
+
+
+
+
+
+
+
+
+   ccc nnnn nnnn   ccccc nnnn   cccccc nnnn nnn nnnnnnn   ccccc nnn nn   ccccc nnn nnnn
+   cccccc nnnn   cccccc nnn nnnn
+====================
+· raised on paper
+a on raised
+b ink on raised bold
+c ink on paper
+d on press
+e soft on press
+f ink on press
+g soft on raised
+h ink on raised
+i accent on raised
+j ink on paper italic
+k on sunk
+l ink on sunk
+m line-strong on paper
+n soft on paper

@@ -1,0 +1,21 @@
+[package]
+name = "luce-cli"
+description = "The luce command: headless for agents and scripts, or the whole of Luce in a terminal."
+version.workspace = true
+edition.workspace = true
+license = "GPL-3.0-or-later"
+publish.workspace = true
+
+[[bin]]
+name = "luce"
+path = "src/main.rs"
+
+[dependencies]
+luce-api.workspace = true
+luce-core.workspace = true
+luce-scripts.workspace = true
+luce-tui.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile = "3"

@@ -1,0 +1,23 @@
+# Once a week: what Standard Ebooks has published since. Every luce picks the new list up from here.
+name: Free books
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/books.py
+      - run: |
+          git diff --quiet -- crates/core/data && exit 0
+          git config user.name "${{ github.repository_owner }}"
+          git config user.email "${{ github.repository_owner_id }}+${{ github.repository_owner }}@users.noreply.github.com"
+          git commit -m "Free books: this week's list" -- crates/core/data
+          git push

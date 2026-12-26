@@ -1,0 +1,65 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+   All   Books   Articles   Writing   Free books
+
+    horror                                                            2 books
+
+   Adventure   Mystery   Science Fiction   Horror   Fantasy   Philosophy
+
+   Frankenstein                                                      5 hours
+   Mary Shelley  A student gives life to what he then can't look at.
+
+   Dracula                                                          11 hours
+   Bram Stoker  A solicitor visits a client who doesn't show in mirrors.
+
+
+
+
+
+
+
+
+
+
+   Enter Add and open   ↑ ↓ Choose   A–Z Search   Tab Library   F1 All keys
+
+====================
+
+   ···   ·····   ········   ·······  abbbbabbbbba
+
+   cddddddccccccccccccccccccccccccccccccccccccccccccccccccccccccccc   e eeeee
+
+   eeeeeeeee   eeeeeee   eeeeeee eeeeeee   ffffff   eeeeeee   eeeeeeeeee
+
+ aaggggggggggggaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaahahhhhhaa
+ aaiiiiaiiiiiiiaahahhhhhhhahhhhhahhhhahhahhhhahhahhhhahhhhhahhhhahhhaaaaaaaaaa
+
+   jjjjjjj                                                          ee eeeee
+   ···· ······  e eeeeeeeee eeeeee e eeeeee eee eeeeeee eeee ee eeeeeeee
+
+
+
+
+
+
+
+
+
+
+   kkkkk ··· ··· ····   k k ······   kkk ······   kkk ·······   kk ··· ····
+
+====================
+· soft on paper
+a on press
+b ink on press
+c on sunk
+d ink on sunk
+e faint on paper
+f accent on paper
+g ink on press bold
+h faint on press
+i soft on press
+j ink on paper bold
+k ink on paper

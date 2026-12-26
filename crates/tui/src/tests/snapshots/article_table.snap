@@ -1,0 +1,95 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+
+                 The weather is the oldest news there is. Rain before seven, fine
+                 by eleven, my grandmother said, and was right about as often as
+                 the forecast.
+
+                 ▎ The world is always larger than the sentence, and the sentence
+                 ▎ is all we can carry home.
+
+                 • Write the hour first, then the light.
+                 • Leave a line empty for whatever you forgot.
+                 • Never tear out a page.
+
+
+                 A year of mornings
+
+                 Season                                            Mornings  Pages
+                 ──────────────────────────────────────────────────────────────────
+                 Winter                                                  81    112
+                 Spring                                                  74     95
+                 Summer, when the light came too early for anyone        52     48
+
+                 I counted them once, with a short program, because I didn’t
+                 believe it:
+
+                   let pages: u32 = notebook
+                       .iter()
+                       .map(|morning| morning.pages)
+                       .sum();
+
+                 日本の随筆には「徒然なるままに」という言葉がある。 The phrase
+                 means roughly in idle hours, and it is the whole method.
+
+                 The notebook is full now. I have bought another just like it, and
+                 the window is the same window.
+
+
+
+   ← → Turn   v Highlight   1 Contents   3 Notes   / Find   Esc Library   - = Width   ? All keys
+====================
+
+
+
+                 ··· ······· ·· ··· ······ ···· ····· ··· aaaa aaaaaa aaaaaa aaaa
+                 aa aaaaaa· ·· ··········· ····· ··· ··· ····· ····· ·· ····· ··
+                 bbb bbbbbbbb·
+
+                 c aaa aaaaa aa aaaaaa aaaaaa aaaa aaa aaaaaaaaa aaa aaa aaaaaaaa
+                 c aa aaa aa aaa aaaaa aaaaa
+
+                 d ····· ··· ···· ······ ···· ··· ······
+                 d ····· · ···· ····· ··· ········ ··· ·······
+                 d ····· ···· ··· · ·····
+
+
+                 e eeee ee eeeeeeee
+
+                 eeeeee                                            eeeeeeee  eeeee
+                 ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff
+                 ······                                                  ··    ···
+                 ······                                                  ··     ··
+                 ······· ···· ··· ····· ···· ··· ····· ··· ······        ··     ··
+
+                 · ······· ···· ····· ···· · ····· ········ ······· · ······
+                 ······· ···
+
+                 gghhhghhhhhhghhhghghhhhhhhhggggggggggggggggggggggggggggggggggggggg
+                 gggggghhhhhhhggggggggggggggggggggggggggggggggggggggggggggggggggggg
+                 gggggghhhhhhhhhhhhhhghhhhhhhhhhhhhhggggggggggggggggggggggggggggggg
+                 gggggghhhhhhhggggggggggggggggggggggggggggggggggggggggggggggggggggg
+
+                 ······· · · · · · · · · · · · · · · · · · · · · ·  ··· ······
+                 ····· ······· aa aaaa aaaaa· ··· ·· ·· ··· ····· ·······
+
+                 ··· ········ ·· ···· ···· · ···· ······ ······· ···· ···· ··· ···
+                 ··· ······ ·· ··· ···· ·······
+
+
+
+   · · iiii   · iiiiiiiii   · iiiiiiii   · iiiii   · iiii   ··· iiiiiii   · · iiiii   · iii iiii
+====================
+· ink on paper
+a ink on paper italic
+b ink on paper underlined
+c accent on paper
+d faint on paper
+e ink on paper bold
+f line on paper
+g on sunk
+h ink on sunk
+i soft on paper

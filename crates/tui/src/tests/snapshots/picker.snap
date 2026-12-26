@@ -1,0 +1,86 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+   ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖
+     Put a picture in                                                                        ~/Downloads
+
+      Type to narrow, or a path
+
+      Downloads       Lamp 2.png                           309 bytes
+      Desktop         Lamp 10.png                          354 bytes
+      Documents
+      Pictures                                                         ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+      Home                                                             ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+                                                                       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+                                                                       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+                                                                       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+                                                                       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+                                                                       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+                                                                       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+                                                                       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+                                                                       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+                                                                       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+                                                                       ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+
+
+
+
+                                                                       Lamp 2.png
+                                                                       309 bytes
+                                                                       Changed 3 days ago
+
+     Enter Take it   ← Folder above   Tab Next place   Ctrl-T Show everything   Esc Never mind
+   ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+   Ctrl-B Bold   Ctrl-T I Italic   / Add   Ctrl-T Change   Ctrl-L Link   Ctrl-F Find   Ctrl-Z Undo
+   Ctrl-Y Redo   Ctrl-A Select   Ctrl-N New page   Ctrl-K Commands   Esc Library   Ctrl-G All keys
+====================
+
+
+   ········································································································
+   aabbbababbbbbbbabbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacccccccccccaaa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+   aadeeeedeedeeeeeeedeededeeeeddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddaa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+   aafgggggggggffffaafggggfgggggfffffffffffffffffffffffffffhhhfhhhhhfaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+   aaacccccccaaaaaaaaaccccaccccccaaaaaaaaaaaaaaaaaaaaaaaaaaiiiaiiiiiaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+   aaacccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+   aaaccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░aa
+   aaaccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░aa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░aa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░aa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░aa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░aa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░aa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░aa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░aa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░aa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░aa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░aa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaajjjjajjjjjaaaaaaaaaaaaaaaaaaaaaaaaaa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacccacccccaaaaaaaaaaaaaaaaaaaaaaaaaaa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaiiiiiiiaiaiiiiaiiiaaaaaaaaaaaaaaaaaa
+   aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+   aacccccaiiiiaiiaaacaiiiiiiaiiiiiaaacccaiiiiaiiiiiaaaccccccaiiiiaiiiiiiiiiiaaacccaiiiiiaiiiiaaaaaaaaaaaaa
+   ········································································································
+   kkkkkk llll   kkkkkk k llllll   k lll   kkkkkk llllll   kkkkkk llll   kkkkkk llll   kkkkkk llll
+   kkkkkk llll   kkkkkk llllll   kkkkkk lll llll   kkkkkk llllllll   kkk lllllll   kkkkkk lll llll
+====================
+· raised on paper
+a on raised
+b ink on raised bold
+c soft on raised
+d on sunk
+e faint on sunk
+f on press
+g ink on press
+h faint on press
+i faint on raised
+j ink on raised
+k ink on paper
+l soft on paper

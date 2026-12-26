@@ -1,0 +1,31 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+
+
+         Luce needs a little more room.
+
+      60 by 16 at least. This is 48 by 12.
+
+
+
+
+
+====================
+
+
+
+
+         ···· ····· · ······ ···· ·····
+
+      aa aa aa aa aaaaaa aaaa aa aa aa aaa
+
+
+
+
+
+====================
+· ink on paper bold
+a soft on paper

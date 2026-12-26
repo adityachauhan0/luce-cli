@@ -1,0 +1,56 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+       Untitled
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   Enter Start the text   Esc Library   Ctrl-Z Undo   Ctrl-G All keys
+====================
+
+
+       ········
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   aaaaa bbbbb bbb bbbb   aaa bbbbbbb   aaaaaa bbbb   aaaaaa bbb bbbb
+====================
+· faint on paper
+a ink on paper
+b soft on paper

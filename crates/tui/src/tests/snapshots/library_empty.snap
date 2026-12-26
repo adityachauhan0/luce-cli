@@ -1,0 +1,60 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+   All   Books   Articles   Writing   Free books    in Essays         Covers
+
+   + New page  n    + Add a book or article  a                      0 things
+
+
+   Nothing written here yet.
+
+   Press n to start a page.
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ← → Books, articles, writing   Enter Open   n New page   ? All keys
+
+====================
+
+   ···   ·····   ········  abbbbbbba  ···· ·····    cc cccccc         ······
+
+   d ··· ····  c    d ··· · ···· ·· ·······  c                      c cccccc
+
+
+   eeeeeee eeeeeee eeee eeee
+
+   ····· · ·· ····· · ·····
+
+
+
+
+
+
+
+
+
+
+
+
+
+   f f ······ ········· ·······   fffff ····   f ··· ····   f ··· ····
+
+====================
+· soft on paper
+a on press
+b ink on press
+c faint on paper
+d accent on paper
+e ink on paper bold
+f ink on paper

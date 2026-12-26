@@ -1,0 +1,51 @@
+# Push a tag such as v0.1.0, and the downloads the installer looks for are made and published.
+name: Release
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+permissions:
+  contents: read
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - { os: macos-15, target: aarch64-apple-darwin }
+          - { os: ubuntu-24.04, target: x86_64-unknown-linux-gnu }
+          - { os: ubuntu-24.04-arm, target: aarch64-unknown-linux-gnu }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: cargo build --release --locked -p luce-cli
+      - name: Pack
+        run: |
+          target/release/luce --version
+          python3 tools/licences.py > THIRD-PARTY.txt
+          mkdir pack && cp target/release/luce LICENSE THIRD-PARTY.txt pack/
+          tar -czf luce-${{ matrix.target }}.tar.gz -C pack .
+      - uses: actions/upload-artifact@v7
+        with:
+          name: luce-${{ matrix.target }}
+          path: luce-*.tar.gz
+
+  publish:
+    if: startsWith(github.ref, 'refs/tags/')
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          merge-multiple: true
+          path: out
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          (cd out && sha256sum luce-*.tar.gz > SHA256SUMS && cat SHA256SUMS)
+          awk -v v="${GITHUB_REF_NAME#v}" '$0 ~ "^## " v {on=1; next} /^## / {on=0} on' CHANGELOG.md > notes.md
+          gh release create "$GITHUB_REF_NAME" out/* --title "$GITHUB_REF_NAME" --notes-file notes.md

@@ -1,0 +1,91 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+
+                 Winter notes
+
+                 Things to look at again when it is quiet.
+                 ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖
+                    Change
+
+                    P Text ✓
+                    1 Heading 1              #
+                    2 Heading 2             ##
+                    3 Heading 3            ###
+                    B Bullet                 -
+                    N Number                1.
+                    T To-do                 []
+                    G Toggle
+                    Q Quote                  >
+                    C Callout                     on till you come to the end: then
+                    E Code                 ```
+                    M Equation              $$
+                    W Diagram       ```mermaid
+                    U Move up
+                    D Move down
+                    Y Make a copy
+                    X Delete
+                 ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+
+
+
+
+
+
+
+   Ctrl-B Bold   Ctrl-T I Italic   / Add   Ctrl-T Change   Ctrl-L Link   Ctrl-F Find
+   Ctrl-Z Undo   Ctrl-Y Redo   Ctrl-A Select   Ctrl-N New page   Ctrl-G All keys
+====================
+
+
+
+                 ······ ·····
+
+                 aaaaaa aa aaaa aa aaaaa aaaa aa aa aaaaaa
+                 bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+                 cccddddddccccccccccccccccccccccc
+                 cccccccccccccccccccccccccccccccc
+                 ccefeggggeheeeeeeeeeeeeeeeeeeecc
+                 cccicjjjjjjjcjcccccccccccccckccc
+                 cccicjjjjjjjcjccccccccccccckkccc
+                 cccicjjjjjjjcjcccccccccccckkkccc
+                 cccicjjjjjjccccccccccccccccckccc
+                 cccicjjjjjjcccccccccccccccckkccc
+                 cccicjjjjjccccccccccccccccckkccc
+                 cccicjjjjjjccccccccccccccccccccc
+                 cccicjjjjjcccccccccccccccccckccc
+                 cccicjjjjjjjcccccccccccccccccccc ll llll lll llll ll lll llll llll
+                 cccicjjjjccccccccccccccccckkkccc
+                 cccicjjjjjjjjcccccccccccccckkccc
+                 cccicjjjjjjjccccccckkkkkkkkkkccc
+                 cccicjjjjcjjcccccccccccccccccccc
+                 cccicjjjjcjjjjcccccccccccccccccc
+                 cccicjjjjcjcjjjjcccccccccccccccc
+                 cccicjjjjjjccccccccccccccccccccc
+                 bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+
+
+
+
+
+
+
+   aaaaaa mmmm   aaaaaa a mmmmmm   a mmm   aaaaaa mmmmmm   aaaaaa mmmm   aaaaaa mmmm
+   aaaaaa mmmm   aaaaaa mmmm   aaaaaa mmmmmm   aaaaaa mmm mmmm   aaaaaa mmm mmmm
+====================
+· ink on paper bold
+a ink on paper
+b raised on paper
+c on raised
+d ink on raised bold
+e on press
+f soft on press
+g ink on press
+h accent on press
+i soft on raised
+j ink on raised
+k faint on raised
+l ink on paper italic
+m soft on paper

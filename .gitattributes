@@ -1,0 +1,14 @@
+* text=auto eol=lf
+*.epub binary
+*.mobi binary
+*.azw3 binary
+*.kfx binary
+*.pdf binary
+*.onnx binary
+*.z binary
+*.png binary
+*.webp binary
+*.gif binary
+*.jpg binary
+Cargo.lock linguist-generated
+*.snap linguist-generated

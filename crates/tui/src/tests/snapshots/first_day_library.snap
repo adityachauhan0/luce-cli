@@ -1,0 +1,76 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+   All   Books   Articles   Writing   Free books                          Latest opened   Covers
+
+   + New page  n    + Add a book or article  a    + Find a free book  5                 0 things
+
+
+   Nothing here yet.
+
+   Drop a book or paste a link on this window. Or press 5 for free books.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ← → Books, articles, writing   Enter Open   n New page   a Add   / Search   ? All keys
+
+====================
+
+  ·aaa·  bbbbb   bbbbbbbb   bbbbbbb   bbbb bbbbb                          bbbbbb bbbbbb   bbbbbb
+
+   c bbb bbbb  d    c bbb b bbbb bb bbbbbbb  d    c bbbb b bbbb bbbb  d                 d dddddd
+
+
+   eeeeeee eeee eeee
+
+   bbbb b bbbb bb bbbbb b bbbb bb bbbb bbbbbbb bb bbbbb b bbb bbbb bbbbbb
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   f f bbbbbb bbbbbbbbb bbbbbbb   fffff bbbb   f bbb bbbb   f bbb   f bbbbbb   f bbb bbbb
+
+====================
+· on press
+a ink on press
+b soft on paper
+c accent on paper
+d faint on paper
+e ink on paper bold
+f ink on paper

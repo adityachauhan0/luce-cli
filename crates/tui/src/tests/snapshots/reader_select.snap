@@ -1,0 +1,94 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+
+                 the bank, and of having nothing to do: once or twice she had
+                 peeped into the book her sister was reading, but it had no
+                 pictures or conversations in it, "and what is the use of a book,"
+                 thought Alice, "without pictures or conversations?"
+                 ▐ 1  2  3  4  n Note  y Copy ▌r own mind (as well as she could,
+                 for the hot day made her feel very sleepy and stupid) whether the
+                 pleasure of making a daisy-chain would be worth the trouble of
+                 getting up and picking the daisies, when suddenly a White Rabbit
+                 with pink eyes ran close by her.
+                   There was nothing so very remarkable in that; nor did Alice
+                 think it so very much out of the way to hear the Rabbit say to
+                 itself, "Oh dear! Oh dear! I shall be too late!" (when she thought
+                 it over afterwards, it occurred to her that she ought to have
+                 wondered at this, but at the time it all seemed quite natural);
+                 but when the Rabbit actually took a watch out of its waistcoat-
+                 pocket, and looked at it, and then hurried on, Alice started to
+                 her feet, for it flashed across her mind that she had never before
+                 seen a rabbit with either a waistcoat-pocket, or a watch to take
+                 out of it, and burning with curiosity, she ran across the field
+                 after it, and was just in time to see it pop down a large rabbit-
+                 hole under the hedge.
+                   In another moment down went Alice after it, never once
+                 considering how in the world she was to get out again.
+                   The rabbit-hole went straight on like a tunnel for some way, and
+                 then dipped suddenly down, so suddenly that Alice had not a moment
+                 to think about stopping herself before she found herself falling
+                 down what seemed to be a very deep well.
+                   Either the well was very deep, or she fell very slowly, for she
+                 had plenty of time as she went down to look about her, and to
+
+
+                                                 2
+   ← → Move   Shift-→ Take in more   1 2 3 4 Highlight   n Note   y Copy   ? All keys
+====================
+
+
+
+                 ···a·····a···a··a······a·······a··a···a····a··a·····a···a···a
+                 ······a····a···a····a···a······a···a········a···a··a···a··a
+                 ········a··a·············a··a···a····a····a··a···a···a··a·a······a
+                 ·······a······a········a········a··a···············
+                 bcdcefeghgijiklkllllkklkllllkbm mmm mmmm mmm mmmm mm mmm mmmmmm
+                 mmm mmm mmm mmm mmmm mmm mmmm mmmm mmmmmm mmm mmmmmmm mmmmmmm mmm
+                 mmmmmmmm mm mmmmmm m mmmmmmmmmmm mmmmm mm mmmmm mmm mmmmmmm mm
+                 mmmmmmm mm mmm mmmmmmm mmm mmmmmmmm mmmm mmmmmmmm m mmmmm mmmmmm
+                 mmmm mmmm mmmm mmm mmmmm mm mmmm
+                   mmmmm mmm mmmmmmm mm nnnn mmmmmmmmmm mm mmmmm mmm mmm mmmmm
+                 mmmmm mm mm nnnn mmmm mmm mm mmm mmm mm mmmm mmm mmmmmm mmm mm
+                 mmmmmmm mmm mmmmm mm mmmmm m mmmmm mm mmm mmmmmm mmmmm mmm mmmmmmm
+                 mm mmmm mmmmmmmmmmm mm mmmmmmmm mm mmm mmmm mmm mmmmm mm mmmm
+                 mmmmmmmm mm mmmmm mmm mm mmm mmmm mm mmm mmmmmm mmmmm mmmmmmmmm
+                 mmm mmmm mmm mmmmmm mmmmmmmm nnnn n nnnnn nnn nn nnn nnnnnnnnnn
+                 nnnnnnm mmm mmmmmm mm mmm mmm mmmm mmmmmmm mmm mmmmm mmmmmmm mm
+                 mmm mmmmm mmm mm mmmmmmm mmmmmm mmm mmmm mmmm mmm mmm mmmmm mmmmmm
+                 mmmm m mmmmmm mmmm mmmmmm m mmmmmmmmmmmmmmmmm mm m mmmmm mm mmmm
+                 mmm mm mmm mmm mmmmmmm mmmm mmmmmmmmmm mmm mmm mmmmmm mmm mmmmm
+                 mmmmm mmm mmm mmm mmmm mm mmmm mm mmm mm mmm mmmm m mmmmm mmmmmmm
+                 mmmm mmmmm mmm mmmmmm
+                   mm mmmmmmm mmmmmm mmmm mmmm mmmmm mmmmm mmm mmmmm mmmm
+                 mmmmmmmmmmm mmm mm mmm mmmmm mmm mmm mm mmm mmm mmmmmm
+                   mmm mmmmmmmmmmm mmmm mmmmmmmm mm mmmm m mmmmmm mmm mmmm mmmm mmm
+                 mmmm mmmmmm mmmmmmmm mmmmm mm mmmmmmmm mmmm mmmmm mmm mmm m mmmmmm
+                 mm mmmmm mmmmm mmmmmmmm mmmmmmm mmmmmm mmm mmmmm mmmmmmm mmmmmmm
+                 mmmm mmmm mmmmmm mm mm m mmmm mmmm mmmmm
+                   mmmmmm mmm mmmm mmm mmmm mmmmm mm mmm mmmm mmmm mmmmmmm mmm mmm
+                 mmm mmmmmm mm mmmm mm mmm mmmm mmmm mm mmmm mmmmm mmmm mmm mm
+
+
+                                                 o
+   m m pppp   mmmmmmm pppp pp pppp   m m m m ppppppppp   m pppp   m pppp   m ppp pppp
+====================
+· ink on select
+a on select
+b raised on paper
+c on mark-1
+d ink on mark-1
+e on mark-2
+f ink on mark-2
+g on mark-3
+h ink on mark-3
+i on mark-4
+j ink on mark-4
+k on raised
+l ink on raised
+m ink on paper
+n ink on paper italic
+o faint on paper
+p soft on paper

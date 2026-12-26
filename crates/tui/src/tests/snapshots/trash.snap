@@ -1,0 +1,64 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+   Trash                                                     Empty the trash
+
+   ░░░░  Alice’s Adventures in Wonderland
+   ░░░░  Lewis Carroll  Novels
+   ░░░░  37 minutes · 1 highlight · children
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+         ▐ “Alice’s Adventures in Wonderland” is in the trash.  Undo ▌
+
+====================
+
+   ·····                                                    abbbbbabbbabbbbba
+
+ cc░░░░ccdddddddcddddddddddcddcddddddddddccccccccccccccccccccccccccccccccccccc
+ cc░░░░cceeeeeceeeeeeeccffffffcccccccccccccccccccccccccccccccccccccccccccccccc
+ cc░░░░ccffcfffffffcfcfcfffffffffcfcffffffffcccccccccccccccccccccccccccccccccc
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+         ghiiiiiiiihiiiiiiiiiihiihiiiiiiiiiiihiihiihiiihiiiiiihhjjjjhg
+
+====================
+· ink on paper bold
+a on hover
+b ink on hover
+c on press
+d ink on press bold
+e soft on press
+f faint on press
+g raised on paper
+h on raised
+i ink on raised
+j accent on raised

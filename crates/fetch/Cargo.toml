@@ -1,0 +1,11 @@
+[package]
+name = "luce-fetch"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "HTTPS downloads of pinned model files, with resume and sha256."
+publish = false
+
+[dependencies]
+sha2 = "0.10"
+ureq = "3"

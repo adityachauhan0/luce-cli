@@ -1,0 +1,43 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖
+  Library
+  ↑                 Up
+  ↓                 Down
+  ←                 All, books, articles, writing: the…
+  →                 All, books, articles, writing, fre…
+  Tab               The next of them, among covers too
+  Shift-Tab         The one before
+  PgUp              A screen up
+  PgDn              A screen down
+  Home              The first
+  End               The last
+  Enter             Open                            ↓ more
+▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+
+====================
+
+····························································
+aabbbbbbbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aacaaaaaaaaaaaaaaaaaddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aacaaaaaaaaaaaaaaaaaddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aacaaaaaaaaaaaaaaaaaddddaddddddadddddddddaddddddddaddddaaaaa
+aacaaaaaaaaaaaaaaaaaddddaddddddadddddddddaddddddddaddddaaaaa
+aacccaaaaaaaaaaaaaaadddaddddaddadddddadddddaddddddadddaaaaaa
+aacccccccccaaaaaaaaadddadddaddddddaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaccccaaaaaaaaaaaaaadaddddddaddaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaccccaaaaaaaaaaaaaadaddddddaddddaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaccccaaaaaaaaaaaaaadddadddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aacccaaaaaaaaaaaaaaadddaddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aacccccaaaaaaaaaaaaaddddaaaaaaaaaaaaaaaaaaaaaaaaaaaaeaeeeeaa
+····························································
+
+====================
+· raised on paper
+a on raised
+b ink on raised bold
+c accent on raised
+d soft on raised
+e faint on raised

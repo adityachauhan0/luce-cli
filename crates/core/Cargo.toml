@@ -1,0 +1,28 @@
+[package]
+name = "luce-core"
+description = "Luce's engine: the .luce file, the library, the command list and the door."
+version.workspace = true
+edition.workspace = true
+license = "GPL-3.0-or-later"
+publish.workspace = true
+
+[dependencies]
+luce-api.workspace = true
+luce-fetch.workspace = true
+luce-ingest.workspace = true
+luce-ocr.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
+getrandom = "0.3"
+imagesize = "0.14"
+interprocess = "2"
+notify = "8"
+pulldown-cmark = { version = "0.13", default-features = false }
+rusqlite = { version = "0.37", features = ["bundled", "blob"] }
+sha2 = "0.10"
+trash = "5"
+zip = { version = "9", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+
+[dev-dependencies]
+tempfile = "3"

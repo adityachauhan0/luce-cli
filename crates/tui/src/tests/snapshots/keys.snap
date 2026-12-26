@@ -1,0 +1,106 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+ ▐ ‹ Library ▌                                 ▐ Alice’s Adventures in Wonderland ▌                  ▐ Find  Contents  Notes  ? ▌
+
+
+     Down the Rabbit-Hole                                           sister on the bank, and of having nothing to do: once or
+        ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖
+          Reading                                                ←                 The word before                        ,
+          →  Space          Next page                            ↓                 A line down                            ut
+          ←  PgUp           Page before                          ↑                 A line up
+          ↓                 Down a line, or the next page        Shift-→           Take in the next                       he
+          ↑                 Up a line, or the page before        Shift-←           Let the last go
+          ]                 Next chapter                         Shift-↓           Take in a line
+          [                 Chapter before                       Shift-↑           Let a line go                          he
+          Home              Start of the chapter                 v                 Make the plain arrows take in more     an
+          End               End of the chapter                   c                 By letter
+          1  c              Contents                             w                 By word                                d
+          3  m              Highlights and notes                 s                 By sentence
+          /                 Find in this                         p                 By paragraph                           o
+          n                 Next found                           1  Enter          Highlight in lamp                      ed
+          Shift-N           Found before                         2                 Highlight in moss
+          v                 Select, to highlight or copy         3                 Highlight in rain
+          Tab               Next link on the page                4                 Highlight in petal                     et,
+          Enter             Follow the link                      n                 Write a note                           o
+          b                 Back to before the link              y  Ctrl-C         Copy
+          .                 Show or hide the bars                x  Delete         Remove the highlight
+          =  +              Longer lines                         ?                 Keys
+          -                 Shorter lines                        Esc  q            Stop selecting
+          p                 Room between paragraphs                                                                       der
+          x  Delete         Remove the one chosen in the list    Anywhere
+          w                 Note on the one chosen in the list   Ctrl-K  Ctrl-P    Commands: go, find, do                 ce
+          u                 Undo                                 Ctrl-F            Search everything
+          Shift-U  Ctrl-R   Redo                                 F9  F2            Day or night                           ome
+          i                 Details                              F1                Keys
+          e                 Export                               Ctrl-N            Start a new page
+          d                 Day or night                         Ctrl-Q  Ctrl-C    Quit                                   e a
+          ?                 Keys
+          Esc  2            Library                                                                                       ly,
+                                                                                                                          out
+          Selecting                                                                                                       t,
+          →                 The next word                                                                                 g
+   ● Ali▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘ed
+
+
+                               0%  ●──────┴───────┴─────┴─────────  10 minutes left in this chapter
+   ← → Turn   v Highlight   1 Contents   3 Notes   / Find   Esc Library   - = Width   d Day or night   ? All keys
+====================
+ ·ababbbbbbba·                                 ·acccccccaccccccccccaccacccccccccca·                  ·abbbbaabbbbbbbbaabbbbbaaba·
+
+
+     dddd ddd ddddddddddd                                           eeeeee ee eee eeeee eee ee eeeeee eeeeeee ee eee eeee ee
+        ··················································································································
+        aafffffffaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaagaaaaaaaaaaaaaaaaacccaccccaccccccaaaaaaaaaaaaaaaaaaaaaaaae
+        aagaagggggaaaaaaaaaaccccaccccaaaaaaaaaaaaaaaaaaaaaaaaaaaagaaaaaaaaaaaaaaaaacaccccaccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaee
+        aagaaggggaaaaaaaaaaaccccaccccccaaaaaaaaaaaaaaaaaaaaaaaaaagaaaaaaaaaaaaaaaaacaccccaccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+        aagaaaaaaaaaaaaaaaaaccccacacccccaccacccaccccaccccaaaaaaaagggggggaaaaaaaaaaaccccaccacccaccccaaaaaaaaaaaaaaaaaaaaaaaee
+        aagaaaaaaaaaaaaaaaaaccacacccccaccacccaccccaccccccaaaaaaaagggggggaaaaaaaaaaacccacccaccccaccaaaaaaaaaaaaaaaaaaaaaaaa
+        aagaaaaaaaaaaaaaaaaaccccacccccccaaaaaaaaaaaaaaaaaaaaaaaaagggggggaaaaaaaaaaaccccaccacaccccaaaaaaaaaaaaaaaaaaaaaaaaa
+        aagaaaaaaaaaaaaaaaaacccccccaccccccaaaaaaaaaaaaaaaaaaaaaaagggggggaaaaaaaaaaacccacaccccaccaaaaaaaaaaaaaaaaaaaaaaaaaaee
+        aaggggaaaaaaaaaaaaaacccccaccacccacccccccaaaaaaaaaaaaaaaaagaaaaaaaaaaaaaaaaaccccacccacccccaccccccaccccaccaccccaaaaaee
+        aagggaaaaaaaaaaaaaaacccaccacccacccccccaaaaaaaaaaaaaaaaaaagaaaaaaaaaaaaaaaaaccaccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+        aagaagaaaaaaaaaaaaaaccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaagaaaaaaaaaaaaaaaaaccaccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaae
+        aagaagaaaaaaaaaaaaaaccccccccccacccacccccaaaaaaaaaaaaaaaaagaaaaaaaaaaaaaaaaaccaccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+        aagaaaaaaaaaaaaaaaaaccccaccaccccaaaaaaaaaaaaaaaaaaaaaaaaagaaaaaaaaaaaaaaaaaccacccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaae
+        aagaaaaaaaaaaaaaaaaaccccacccccaaaaaaaaaaaaaaaaaaaaaaaaaaagaagggggaaaaaaaaaacccccccccaccaccccaaaaaaaaaaaaaaaaaaaaaaee
+        aagggggggaaaaaaaaaaacccccaccccccaaaaaaaaaaaaaaaaaaaaaaaaagaaaaaaaaaaaaaaaaacccccccccaccaccccaaaaaaaaaaaaaaaaaaaaaa
+        aagaaaaaaaaaaaaaaaaacccccccaccacccccccccaccaccccaaaaaaaaagaaaaaaaaaaaaaaaaacccccccccaccaccccaaaaaaaaaaaaaaaaaaaaaa
+        aagggaaaaaaaaaaaaaaaccccaccccaccacccaccccaaaaaaaaaaaaaaaagaaaaaaaaaaaaaaaaacccccccccaccacccccaaaaaaaaaaaaaaaaaaaaahhe
+        aagggggaaaaaaaaaaaaaccccccacccaccccaaaaaaaaaaaaaaaaaaaaaagaaaaaaaaaaaaaaaaacccccacaccccaaaaaaaaaaaaaaaaaaaaaaaaaaae
+        aagaaaaaaaaaaaaaaaaaccccaccaccccccacccaccccaaaaaaaaaaaaaagaaggggggaaaaaaaaaccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+        aagaaaaaaaaaaaaaaaaaccccaccaccccacccaccccaaaaaaaaaaaaaaaagaaggggggaaaaaaaaaccccccacccacccccccccaaaaaaaaaaaaaaaaaaa
+        aagaagaaaaaaaaaaaaaaccccccacccccaaaaaaaaaaaaaaaaaaaaaaaaagaaaaaaaaaaaaaaaaaccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+        aagaaaaaaaaaaaaaaaaacccccccacccccaaaaaaaaaaaaaaaaaaaaaaaagggaagaaaaaaaaaaaaccccacccccccccaaaaaaaaaaaaaaaaaaaaaaaaa
+        aagaaaaaaaaaaaaaaaaaccccacccccccaccccccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeee
+        aagaaggggggaaaaaaaaaccccccacccacccaccccccaccacccaccccaaaaffffffffaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+        aagaaaaaaaaaaaaaaaaaccccaccacccacccaccccccaccacccaccccaaaggggggaaggggggaaaacccccccccacccacccccaccaaaaaaaaaaaaaaaaaee
+        aagaaaaaaaaaaaaaaaaaccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaggggggaaaaaaaaaaaaccccccaccccccccccaaaaaaaaaaaaaaaaaaaaaa
+        aagggggggaaggggggaaaccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaggaaggaaaaaaaaaaaacccaccacccccaaaaaaaaaaaaaaaaaaaaaaaaaaaeee
+        aagaaaaaaaaaaaaaaaaacccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaggaaaaaaaaaaaaaaaaccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+        aagaaaaaaaaaaaaaaaaaccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaggggggaaaaaaaaaaaacccccacacccaccccaaaaaaaaaaaaaaaaaaaaaaa
+        aagaaaaaaaaaaaaaaaaacccaccacccccaaaaaaaaaaaaaaaaaaaaaaaaaggggggaaggggggaaaaccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaae e
+        aagaaaaaaaaaaaaaaaaaccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+        aagggaagaaaaaaaaaaaacccccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeee
+        aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaeee
+        aafffffffffaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaee
+        aagaaaaaaaaaaaaaaaaacccaccccaccccaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaae
+   i jjj··················································································································ee
+
+
+                             aabbaagkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkaaccacccccccaccccaccaccccacccccccaa
+   e e llll   e lllllllll   e llllllll   e lllll   e llll   eee lllllll   e e lllll   e lll ll lllll   e lll llll
+====================
+· raised on paper
+a on raised
+b ink on raised
+c soft on raised
+d ink on paper bold
+e ink on paper
+f ink on raised bold
+g accent on raised
+h ink on paper italic
+i accent on paper
+j ink on mark-2
+k line-strong on raised
+l soft on paper

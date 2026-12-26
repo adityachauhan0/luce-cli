@@ -1,0 +1,12 @@
+<smil xmlns="http://www.w3.org/ns/SMIL" xmlns:epub="http://www.idpf.org/2007/ops" version="3.0">
+  <body>
+    <seq epub:textref="c1.xhtml" epub:type="chapter">
+      <par id="p-h"><text src="c1.xhtml#h"/><audio src="audio/told.wav" clipBegin="0:00:00.000" clipEnd="0:00:01.000"/></par>
+      <par id="p-w1"><text src="c1.xhtml#w1"/><audio src="audio/told.wav" clipBegin="0:00:01.000" clipEnd="0:00:01.400"/></par>
+      <par id="p-w2"><text src="c1.xhtml#w2"/><audio src="audio/told.wav" clipBegin="1.4s" clipEnd="1700ms"/></par>
+      <par id="p-w3"><text src="c1.xhtml#w3"/><audio src="audio/told.wav" clipBegin="0:00:01.700" clipEnd="0:00:02.400"/></par>
+      <par id="p-s2"><text src="c1.xhtml#s2"/><audio src="audio/told.wav" clipBegin="0:00:02.400" clipEnd="0:00:05.000"/></par>
+      <par id="p-p2"><text src="c1.xhtml#p2"/><audio src="audio/told.wav" clipBegin="0:00:05.300" clipEnd="0:00:08.000"/></par>
+    </seq>
+  </body>
+</smil>

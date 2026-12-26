@@ -1,0 +1,46 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+   All   Books   Articles   Writing   Free books
+
+   Alice’s Adventures in Wonderland                   0%
+   Lewis Carroll  Novels
+
+   On Keeping a Notebook by the Window               30%
+   Mira Lindqvist  Essays
+
+   Winter notes
+   Page
+
+
+
+   ← → Books, articles, writing   Enter Open   ? All keys
+
+====================
+
+  ·aaa·  bbbbb   bbbbbbbb   bbbbbbb   bbbb bbbbb
+
+ ··ccccccc·cccccccccc·cc·cccccccccc···················dd··
+ ··ddddd·ddddddd··eeeeee··································
+
+   ff fffffff f ffffffff ff fff ffffff               bbb
+   bbbb bbbbbbbbb  gggggg
+
+   ffffff fffff
+   bbbb
+
+
+
+   h h bbbbbb bbbbbbbbb bbbbbbb   hhhhh bbbb   h bbb bbbb
+
+====================
+· on press
+a ink on press
+b soft on paper
+c ink on press bold
+d soft on press
+e faint on press
+f ink on paper bold
+g faint on paper
+h ink on paper

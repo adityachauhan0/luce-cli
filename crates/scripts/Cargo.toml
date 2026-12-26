@@ -1,0 +1,22 @@
+[package]
+name = "luce-scripts"
+description = "Runs init.lua and JavaScript plugins, each in a process of its own."
+version.workspace = true
+edition.workspace = true
+license = "GPL-3.0-or-later"
+publish.workspace = true
+
+[dependencies]
+luce-api.workspace = true
+luce-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+mlua = { version = "0.12", features = ["lua54", "vendored", "serde"] }
+rquickjs = "0.15"
+
+[dev-dependencies]
+tempfile = "3"
+
+[[test]]
+name = "scripts"
+harness = false

@@ -1,0 +1,32 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace.dependencies]
+luce-api = { path = "crates/api" }
+luce-core = { path = "crates/core" }
+luce-tui = { path = "crates/tui" }
+luce-scripts = { path = "crates/scripts" }
+luce-fetch = { path = "crates/fetch" }
+luce-ingest = { path = "crates/ingest" }
+luce-ocr = { path = "crates/ocr" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+opt-level = 2
+[profile.dev.package.luce-ocr]
+opt-level = 3
+
+[profile.release]
+# No LTO: it drops a symbol of the standard library that ONNX Runtime needs on a Mac.
+strip = true
+codegen-units = 4

@@ -1,0 +1,12 @@
+[package]
+name = "luce-ocr"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Reads scanned pages with PP-OCRv5: text lines and word boxes."
+publish = false
+
+[dependencies]
+luce-fetch = { path = "../fetch" }
+luce-ingest = { path = "../ingest" }
+ort = { version = "=2.0.0-rc.15", default-features = false, features = ["std", "download-binaries", "tls-native", "api-24"] }

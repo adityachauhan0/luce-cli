@@ -1,0 +1,72 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+                 The rain came early
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   Enter Start the text   Esc Library   Ctrl-Z Undo   Ctrl-G All keys
+====================
+
+
+                 ··· ···· ···· ·····
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   aaaaa bbbbb bbb bbbb   aaa bbbbbbb   aaaaaa bbbb   aaaaaa bbb bbbb
+====================
+· ink on paper bold
+a ink on paper
+b soft on paper

@@ -1,0 +1,73 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+
+
+
+                 Nothing open yet.
+
+                 Drop a book on this window, or find a free one below.
+
+
+
+                 Start writing  just type, and it is a new page
+
+                 Find a free book  1,500 classics, yours to keep
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   Tab Library   Ctrl-B Free books   Ctrl-N New page   Ctrl-F Search   F1 All keys
+
+====================
+
+
+
+
+
+                 ······· ···· ····
+
+                 aaaa a aaaa aa aaaa aaaaaaa aa aaaa a aaaa aaa aaaaaa
+
+
+
+                 aaaaa aaaaaaa  bbbb bbbbb bbb bb bb b bbb bbbb
+
+                 aaaa a aaaa aaaa  bbbbb bbbbbbbbb bbbbb bb bbbb
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   ccc aaaaaaa   cccccc aaaa aaaaa   cccccc aaa aaaa   cccccc aaaaaa   cc aaa aaaa
+
+====================
+· ink on paper bold
+a soft on paper
+b faint on paper
+c ink on paper

@@ -1,0 +1,91 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+   All   Books   Articles   Writing   Free books                          Latest opened   Covers
+
+   Everything              + New page  n    + Add a book or article  a                  8 things
+   Essays
+   Novels                  ░░░░  Alice’s Adventures in Wonderland                             0%
+     For winter            ░░░░  Lewis Carroll  Novels
+                           ░░░░  37 minutes · 1 highlight · children
+
+                 ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖          30%
+                   Export “Alice’s Adventures in Wonderland”
+
+                    Markdown  HTML  Plain text  The original file
+
+                    ▣ With highlights and notes
+
+                   To  ~/Downloads/Alice’s Adventures in Wonderland.md
+                                                                                        Finished
+
+
+                    Save the file   Copy it instead
+                 ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘          12%
+                           ░░░░  夏目漱石  Novels
+                           ░░░░  5 hours left
+
+                           ░░░░  Moby-Dick; or, The Whale                                    43%
+                           ░░░░  Herman Melville  Novels/For winter
+                           ░░░░  3 hours left
+
+
+   ← → Books, articles, writing   Enter Open   n New page   a Add   / Search   ? All keys
+
+====================
+
+  ·aaa·  bbbbb   bbbbbbbb   bbbbbbb   bbbb bbbbb                          bbbbbb bbbbbb   bbbbbb
+
+   cccccccccc              d bbb bbbb  e    d bbb b bbbb bb bbbbbbb  e                  e eeeeee
+   bbbbbb
+   bbbbbb                ··░░░░··fffffff·ffffffffff·ff·ffffffffff·····························gg··
+     bbb bbbbbb          ··░░░░··ggggg·ggggggg··hhhhhh············································
+                         ··░░░░··hh·hhhhhhh·h·h·hhhhhhhhh·h·hhhhhhhh······························
+
+                 iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii          bbb
+                 jjkkkkkkjkkkkkkkkjkkkkkkkkkkjkkjkkkkkkkkkkkjjjjjjjjjjjjjjjjjjjjjjj
+                 jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jjlmmmmmmmmljnnnnjjnnnnnjnnnnjjnnnjnnnnnnnnjnnnnjjjjjjjjjjjjjjjjjj
+                 jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jjjojppppjppppppppppjpppjpppppjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jjppjqrrrrrrrrrrrrrrrrrrrqrrrrrrrrrrqrrqrrrrrrrrrrrrrqqqqqqqqqqqjj
+                 jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj     bbbbbbbb
+                 jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jjlmmmmlmmmlmmmmljsttttsttstttttttsjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii          bbb
+                           ░░░░  b b b b   eeeeee
+                           ░░░░  e eeeee eeee
+
+                           ░░░░  cccccccccc ccc ccc ccccc                                    bbb
+                           ░░░░  bbbbbb bbbbbbbb  eeeeeeeeee eeeeee
+                           ░░░░  e eeeee eeee
+
+
+   u u bbbbbb bbbbbbbbb bbbbbbb   uuuuu bbbb   u bbb bbbb   u bbb   u bbbbbb   u bbb bbbb
+
+====================
+· on press
+a ink on press
+b soft on paper
+c ink on paper bold
+d accent on paper
+e faint on paper
+f ink on press bold
+g soft on press
+h faint on press
+i raised on paper
+j on raised
+k ink on raised bold
+l on accent
+m accent-ink on accent
+n ink on raised
+o accent on raised
+p soft on raised
+q on sunk
+r ink on sunk
+s on hover
+t ink on hover
+u ink on paper

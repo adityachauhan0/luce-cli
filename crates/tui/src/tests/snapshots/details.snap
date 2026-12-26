@@ -1,0 +1,86 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+   All   Books   Articles   Writing   Free books                          Latest opened   Covers
+
+   Everything              + New page  n    + Add a book or article  a                  8 things
+   Essays
+   Novels                  ░░░░  Alice’s Adventures in Wonderland                             0%
+     For winter            ░░░░  Lewis Carroll  Novels
+                 ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖
+                   ░░░░░░░░░░░░  Alice’s Adventures in Wonderland
+                   ░░░░░░░░░░░░                                                              30%
+                   ░░░░░░░░░░░░  Kind        Book · epub
+                   ░░░░░░░░░░░░  By          Lewis Carroll
+                   ░░░░░░░░░░░░  Length      8710 words, 37 minutes
+                   ░░░░░░░░░░░░  Read        0%
+                   ░░░░░░░░░░░░  Highlights  1
+                   ░░░░░░░░░░░░  Tags        children
+                   ░░░░░░░░░░░░  Folder      Novels
+                                 Added       1 month ago                                Finished
+                                 Opened      1 hour ago
+                                 File        …ce’s Adventures in Wonderland.luce
+
+                                                                                             12%
+                                  r Rename   m Move   e Export   x Delete
+                 ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+
+                           ░░░░  Moby-Dick; or, The Whale                                    43%
+                           ░░░░  Herman Melville  Novels/For winter
+                           ░░░░  3 hours left
+
+
+   ← → Books, articles, writing   Enter Open   n New page   a Add   / Search   ? All keys
+
+====================
+
+  ·aaa·  bbbbb   bbbbbbbb   bbbbbbb   bbbb bbbbb                          bbbbbb bbbbbb   bbbbbb
+
+   cccccccccc              d bbb bbbb  e    d bbb b bbbb bb bbbbbbb  e                  e eeeeee
+   bbbbbb
+   bbbbbb                ··░░░░··fffffff·ffffffffff·ff·ffffffffff·····························gg··
+     bbb bbbbbb          ··░░░░··ggggg·ggggggg··hhhhhh············································
+                 iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii···············
+                 jj░░░░░░░░░░░░jjkkkkkkkjkkkkkkkkkkjkkjkkkkkkkkkkjjjjjjjjjjjjjjjjjj
+                 jj░░░░░░░░░░░░jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj          bbb
+                 jj░░░░░░░░░░░░jjlllljjjjjjjjmmmmjmjmmmmjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jj░░░░░░░░░░░░jjlljjjjjjjjjjmmmmmjmmmmmmmjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jj░░░░░░░░░░░░jjlllllljjjjjjmmmmjmmmmmmjmmjmmmmmmmjjjjjjjjjjjjjjjj
+                 jj░░░░░░░░░░░░jjlllljjjjjjjjmmjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jj░░░░░░░░░░░░jjlllllllllljjmjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jj░░░░░░░░░░░░jjlllljjjjjjjjmmmmmmmmjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jj░░░░░░░░░░░░jjlllllljjjjjjmmmmmmjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jjjjjjjjjjjjjjjjllllljjjjjjjmjmmmmmjmmmjjjjjjjjjjjjjjjjjjjjjjjjjjj     bbbbbbbb
+                 jjjjjjjjjjjjjjjjlllllljjjjjjmjmmmmjmmmjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jjjjjjjjjjjjjjjjlllljjjjjjjjmmmmmjmmmmmmmmmmjmmjmmmmmmmmmmmmmmmjjj
+                 jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj
+                 jjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjjj          bbb
+                 jjjjjjjjjjjjjjjjnonoooooonjnonoooonjnonoooooonjnonoooooonjjjjjjjjj
+                 iiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii
+
+                           ░░░░  cccccccccc ccc ccc ccccc                                    bbb
+                           ░░░░  bbbbbb bbbbbbbb  eeeeeeeeee eeeeee
+                           ░░░░  e eeeee eeee
+
+
+   p p bbbbbb bbbbbbbbb bbbbbbb   ppppp bbbb   p bbb bbbb   p bbb   p bbbbbb   p bbb bbbb
+
+====================
+· on press
+a ink on press
+b soft on paper
+c ink on paper bold
+d accent on paper
+e faint on paper
+f ink on press bold
+g soft on press
+h faint on press
+i raised on paper
+j on raised
+k ink on raised bold
+l faint on raised
+m soft on raised
+n on hover
+o ink on hover
+p ink on paper

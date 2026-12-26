@@ -1,0 +1,114 @@
+---
+source: crates/tui/src/tests/screens.rs
+---
+
+
+
+                 Everything
+
+                 One
+
+
+                 One
+
+              ⠿  Words with a note¹
+
+                   Look out.
+
+                                          n       n(n + 1)
+                                          ∑  i = ──────────
+                                        i = 1        2
+
+                   ↗ example.org/essay                                example.org
+
+                 ▎ Alice was beginning to get very tired
+                   Alice’s Adventures in Wonderland
+
+                 ›Tab 1   Tab 2
+                 ──────────────────────────────────────────────────────────────────
+                 Behind the first
+
+                 On the left
+
+                 On the right
+
+                 On the left                       On the right
+
+                 1 The note itself.
+
+
+
+
+
+
+
+
+
+
+
+
+
+   Ctrl-O Open   Ctrl-T Change, move, delete   Enter Go on below   Ctrl-Z Undo   Ctrl-G All keys
+====================
+
+
+
+                 ··········
+
+                 aaa
+
+
+                 ···
+
+              b  ccccc cccc c ccccd
+
+                 eeffffeffffeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
+
+                                          c       ccc c cc
+                                          c  c c cccccccccc
+                                        c c c        c
+
+                 gghgiiiiiiiiiiiiiiiiiggggggggggggggggggggggggggggggggjjjjjjjjjjjgg
+
+                 d kkkkk kkk kkkkkkkkk kk kkk kkkk kkkkk
+                   bbbbbbb bbbbbbbbbb bb bbbbbbbbbb
+
+                 daaa a   aaa a
+                 llllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllllll
+                 cccccc ccc ccccc
+
+                 cc ccc cccc
+
+                 cc ccc ccccc
+
+                 cc ccc cccc                       cc ccc ccccc
+
+                 d aaa aaaa aaaaaaa
+
+
+
+
+
+
+
+
+
+
+
+
+
+   cccccc aaaa   cccccc aaaaaaa aaaaa aaaaaa   ccccc aa aa aaaaa   cccccc aaaa   cccccc aaa aaaa
+====================
+· ink on paper bold
+a soft on paper
+b faint on paper
+c ink on paper
+d accent on paper
+e on glow
+f ink on glow
+g on sunk
+h soft on sunk
+i ink on sunk
+j faint on sunk
+k ink on paper italic
+l line-strong on paper
