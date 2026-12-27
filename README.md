@@ -170,3 +170,7 @@ To [Ratatui](https://ratatui.rs), [SQLite](https://sqlite.org), [resvg](https://
 [GPL-3.0-or-later](LICENSE). Use it, study it, change it, share it, and pass those rights on.
 
 Found something broken? [Open an issue](https://github.com/adityachauhan0/luce-cli/issues). See [CONTRIBUTING](CONTRIBUTING.md) before sending code.
+
+---
+
+<sub>Built by [Aditya Chauhan](https://github.com/adityachauhan0) · [@dragonofllms](https://x.com/dragonofllms) · [research.adityac.tech](https://research.adityac.tech)</sub>
